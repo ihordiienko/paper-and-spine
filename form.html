@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper & Spine | Form</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1>Paper & Spine</h1>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="media.html">Media</a>
+    <a href="form.html">Form</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+        <h2>Book Hold & Reading Club Registration</h2>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="full-name">Full Name *</label>
+                <input type="text" id="full-name" name="full_name" required>
+
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="details">Details (Book Title, Session/Day or Question)</label>
+                <input type="text" id="details" name="details">
+            </div>
+            <fieldset class="form-group">
+                <legend>How can we help?</legend>
+                <label for="help-reserve">
+                    <input type="radio" id="help-reserve" name="help_topic" value="reserve">
+                    Reserve a book for pickup
+                </label>
+                <label for="help-session">
+                    <input type="radio" id="help-session" name="help_topic" value="session">
+                    Join a weekly reading session
+                </label>
+                <label for="help-question">
+                    <input type="radio" id="help-question" name="help_topic" value="question">
+                    General question
+                </label>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <legend>Optional updates</legend>
+                <label for="opt-arrivals">
+                    <input type="checkbox" id="opt-arrivals" name="updates" value="new_arrivals">
+                    Send me the monthly new arrivals list
+                </label>
+                <label for="opt-reminders">
+                    <input type="checkbox" id="opt-reminders" name="updates" value="event_reminders">
+                    Email me a reminder before events
+                </label>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Submit Request</button>
+                <button type="reset" class="btn-reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+  </main>
+
+  <footer>
+    <p> &copy;2026 Paper & Spine. All rights reserved.</p>
+  </footer>
+</body>
+</html>
