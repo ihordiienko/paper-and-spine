@@ -42,7 +42,7 @@ footer {
 }
 .hero {
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-                        url("../Media/images/bookcase_old.jpg");
+                        url("../media/images/bookcase_old.jpg");
     background-size: cover;
     background-position: center;
     color: white;
